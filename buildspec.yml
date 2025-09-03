@@ -6,8 +6,5 @@ phases:
       python: 3.9 # or 3.11 if your project needs newer
   build:
     commands:
-      - echo "Starting run.py with arguments..."
-      - python run.py \
-        --scan_type "$SCAN_TYPE" \
-        --email "$EMAIL" \
-        --team_name "$TEAM_NAME"
+      - echo "Running run.py with SCAN_TYPE=$SCAN_TYPE EMAIL=$EMAIL TEAM_NAME=$TEAM_NAME"
+      - python run.py --scan_type "$SCAN_TYPE" --email "$EMAIL" --team_name "$TEAM_NAME"
